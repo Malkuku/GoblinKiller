@@ -1,4 +1,5 @@
 <template>
+<<<<<<< HEAD:src/战斗日志/App.vue
   <div class="app-container animus-theme">
     <!-- 全局扫描线遮罩 -->
     <div class="scanlines"></div>
@@ -784,3 +785,11 @@ const replayCombat = () => {
   .list-section ul li { margin-bottom: 4px; }
 }
 </style>
+=======
+  <div></div>
+</template>
+
+<script setup lang="ts"></script>
+
+<style lang="scss" scoped></style>
+>>>>>>> ff8b18154b005eb6d0376a11ef6c9c1cbcc6440b:初始模板/前端界面/新建为src文件夹中的文件夹/App.vue
